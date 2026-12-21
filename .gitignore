@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*_resource_counts.json
+*.pyc
+.DS_Store
